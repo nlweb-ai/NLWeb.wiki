@@ -6,4 +6,5 @@ Last night (July 8, 2025), we merged over the refactored 'code' folder so that i
 We are working our way through the documentation updates to coincide, and invite you to help us test!
 
 Thanks!
-- The NLWeb team
+
+~The NLWeb team
