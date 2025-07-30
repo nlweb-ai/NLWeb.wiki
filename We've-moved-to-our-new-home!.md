@@ -3,7 +3,7 @@ Hey everyone!
 **What's happening**
 
 We've migrated the repository from microsoft/NLWeb to our new independent GitHub organization at NLWeb-ai. This move reflects our commitment to open-source principles and our belief that the AI-powered web should be open, collaborative, and community-driven. Don't worry - all your commit history, issues, and pull requests came with us!
-* New Repository: [https://github.com/NLWeb-ai/NLWeb](https://github.com/NLWeb-ai/NLWeb)
+* New Repository: [https://github.com/nlweb-ai/NLWeb](https://github.com/nlweb-ai/NLWeb)
 * Discord: [https://discord.gg/fHZpPXvn](https://discord.com/invite/fHZpPXvn) - Come chat with us!
 
 **Why we're making this move:**
